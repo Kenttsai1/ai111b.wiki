@@ -44,7 +44,7 @@ https://github.com/linyiLYi/snake-ai/blob/master/README_CN.md
 
 剛開始，是使用多層感知機模型，然後制定了一套簡單的獎勵機制，吃水果+1，撞牆-1，而從這套獎懲機制中，AI只學會了一件事，就是如何讓自己不被撞暈
 ## 所以他開始轉圈圈...
-![](https://hackmd.io/_uploads/B1eMI5dP2.gif)
+![](https://hackmd.io/_uploads/B1eMI5dP2.png)
 
 
 總結一下，就是AI覺得拿到獎勵的概率太低所以他開始逃避只會轉圈，因為雖然拿不到獎勵，但也死不了
