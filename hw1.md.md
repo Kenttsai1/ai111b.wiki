@@ -1,3 +1,5 @@
+# 參考同學們的程式碼並理解
+
 ``` python
 
 import matplotlib.pyplot as plt
