@@ -13,7 +13,7 @@ import openai
 # SET OpenAI API KEY
 openai.api_key = 'YOUR_API_KEY'
 
-# 用户裡使數據
+# 用户歷史數據
 user_history = [
     '喜歡科幻電影',
     '喜歡閱讀小說',
